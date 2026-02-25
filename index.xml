@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<!DOCTYPE books SYSTEM "books.dtd">
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="books.xsd">
+    <book>
+        <title>Wings of Fire</title>
+        <author>A.P.J. Abdul Kalam</author>
+        <isbn>978-8173711466</isbn>
+        <publisher>Universities Press</publisher>
+        <edition>1st Edition</edition>
+        <price>350.00</price>
+    </book>
+    <book>
+        <title>The God of Small Things</title>
+        <author>Arundhati Roy</author>
+        <isbn>978-0143033592</isbn>
+        <publisher>Penguin India</publisher>
+        <edition>Reprint</edition>
+        <price>499.00</price>
+    </book>
+    <book>
+        <title>Malgudi Days</title>
+        <author>R.K. Narayan</author>
+        <isbn>978-0141188027</isbn>
+        <publisher>Indian Thought Publications</publisher>
+        <edition>Revised Edition</edition>
+        <price>299.00</price>
+    </book>
+</books>
